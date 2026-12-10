@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+data_cache/
+results/
+paper_trades*.csv
+.DS_Store
+paper_accounts/
+logs/
+real_account.json
+
+# Personal settings (your SEC contact email). The app creates a fresh one on first run.
+my_settings.toml
+
+# Editor leftovers
+*.swp
+*.swo
+
+# Screenshots not used in the README
+screenshots/old/

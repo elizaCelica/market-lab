@@ -1,0 +1,11 @@
+# Market Lab's look. Streamlit reads this automatically when you start the app from this folder.
+[theme]
+base = "light"
+primaryColor = "#1F3A5F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F4F6"
+textColor = "#1B1F24"
+font = "sans serif"
+
+[server]
+runOnSave = true   # reload the page by itself whenever a .py file is saved
